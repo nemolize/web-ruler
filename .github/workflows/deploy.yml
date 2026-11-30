@@ -32,7 +32,7 @@ jobs:
           body: "Version Preview URL: ⏳deployment is in progress..."
 
       - uses: actions/checkout@v6
-      - uses: nemolize/actions/setup@ffbe3737f01cb4e563dd19424761da8c3c9a9173 # v1.2.0
+      - uses: nemolize/actions/setup@5d31663b9013a671ff8fe8b84900a88b9878f0c1 # v1.5.0
 
       - name: Restore build cache
         uses: actions/cache@v4
