@@ -31,7 +31,7 @@ jobs:
           marker: preview-url
           body: "Version Preview URL: ⏳deployment is in progress..."
 
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: nemolize/actions/setup@5d31663b9013a671ff8fe8b84900a88b9878f0c1 # v1.5.0
 
       - name: Restore build cache
